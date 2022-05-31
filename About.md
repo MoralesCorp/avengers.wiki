@@ -1,3 +1,3 @@
-Esta es la apgina about
+### Esta es la pagina about
 
 acerca de
